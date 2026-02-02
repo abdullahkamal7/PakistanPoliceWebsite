@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pakistan Police - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Toast Container -->
+    <div id="toastContainer" class="toast-container"></div>
+    
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay"></div>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <svg class="logo-svg" width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Shield -->
+                    <path d="M17.5 2L4 8V16C4 26 17.5 32 17.5 32C17.5 32 31 26 31 16V8L17.5 2Z" fill="#ff5722"/>
+                    <!-- Inner Shield -->
+                    <path d="M17.5 5L7 10V16C7 24 17.5 29 17.5 29C17.5 29 28 24 28 16V10L17.5 5Z" fill="#ffffff"/>
+                    <!-- Badge Circle -->
+                    <circle cx="17.5" cy="17.5" r="7" fill="#0052a3"/>
+                    <!-- Badge Star -->
+                    <path d="M17.5 13L19.5 20H26.5L21 24.5L23 31.5L17.5 27L12 31.5L14 24.5L8.5 20H15.5L17.5 13Z" fill="#ff5722"/>
+                </svg>
+                <span>Pakistan Police</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="stations.html">Stations</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Pakistan Police</h1>
+            <p>Committed to Protect, Serve & Ensure Justice</p>
+            <button class="cta-btn" onclick="document.getElementById('services').scrollIntoView()">Learn More</button>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="stats">
+        <div class="stat-card">
+            <h3>500+</h3>
+            <p>Police Stations</p>
+        </div>
+        <div class="stat-card">
+            <h3>50,000+</h3>
+            <p>Officers & Staff</p>
+        </div>
+        <div class="stat-card">
+            <h3>24/7</h3>
+            <p>Emergency Services</p>
+        </div>
+        <div class="stat-card">
+            <h3>100%</h3>
+            <p>Commitment to Safety</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">📋</div>
+                <h3>FIR Registration</h3>
+                <p>File complaints and First Information Report (FIR) online or at your nearest station.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🔍</div>
+                <h3>Case Investigation</h3>
+                <p>Professional investigation team working 24/7 to solve crimes efficiently.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🆘</div>
+                <h3>Emergency Response</h3>
+                <p>Rapid emergency response team available for immediate assistance. Dial 15 or 911.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📞</div>
+                <h3>Lost & Found</h3>
+                <p>Search for lost items or report found belongings to help reunite with owners.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🚗</div>
+                <h3>Traffic Control</h3>
+                <p>Managing traffic, road safety, and vehicle registration services.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">👮</div>
+                <h3>Community Policing</h3>
+                <p>Building trust and cooperation between police and community members.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Features Section -->
+    <section class="features">
+        <h2>Why Choose Pakistan Police?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Swift Response</h3>
+                <p>Our trained officers respond to emergency calls within minutes, ensuring your safety is our top priority with rapid deployment teams across all regions.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎓</div>
+                <h3>Professional Training</h3>
+                <p>All our personnel undergo rigorous training programs in modern policing techniques, community engagement, and crisis management for quality service delivery.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💻</div>
+                <h3>Digital Services</h3>
+                <p>Access our online portal for FIR registration, complaint filing, license verification, and many other services from the comfort of your home.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Data Security</h3>
+                <p>Your personal information is protected with the latest encryption technology and security protocols following international standards.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🌍</div>
+                <h3>Community Focus</h3>
+                <p>We believe in building strong relationships with communities through transparent communication and collaborative problem-solving initiatives.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <h3>Multi-Channel Support</h3>
+                <p>Report issues through phone, website, mobile app, or visit your nearest station. Multiple channels for your convenience and accessibility.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Achievements -->
+    <section class="achievements">
+        <h2>Recent Achievements</h2>
+        <div class="achievements-grid">
+            <div class="achievement-item">
+                <div class="achievement-number">95%</div>
+                <h3>Case Resolution Rate</h3>
+                <p>Successfully resolved 95% of registered cases in 2025 with dedicated investigation teams.</p>
+            </div>
+            <div class="achievement-item">
+                <div class="achievement-number">45,000+</div>
+                <h3>Crimes Prevented</h3>
+                <p>Prevented over 45,000 potential crimes through proactive community policing and surveillance.</p>
+            </div>
+            <div class="achievement-item">
+                <div class="achievement-number">3.2M+</div>
+                <h3>Citizens Served</h3>
+                <p>Provided assistance to over 3.2 million citizens through various police services and initiatives.</p>
+            </div>
+            <div class="achievement-item">
+                <div class="achievement-number">500+</div>
+                <h3>Training Programs</h3>
+                <p>Conducted over 500 training sessions on public safety, security awareness, and legal rights.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Important Announcements -->
+    <section class="announcements">
+        <h2>Important Announcements</h2>
+        <div class="announcements-grid">
+            <div class="announcement-card">
+                <div class="announcement-date">Feb 2, 2026</div>
+                <h3>New Online FIR System Launched</h3>
+                <p>We have launched an improved online FIR registration system for your convenience. File complaints anytime, anywhere with real-time tracking.</p>
+                <a href="services.html" class="announcement-link">Learn More →</a>
+            </div>
+            <div class="announcement-card">
+                <div class="announcement-date">Jan 28, 2026</div>
+                <h3>Recruitment Drive 2026</h3>
+                <p>Pakistan Police is hiring talented professionals. Apply now for various positions including Constables, ASI, and IT Specialists. Exciting career opportunities await!</p>
+                <a href="recruitment.html" class="announcement-link">View Positions →</a>
+            </div>
+            <div class="announcement-card">
+                <div class="announcement-date">Jan 15, 2026</div>
+                <h3>Community Safety Workshop</h3>
+                <p>Free workshop on home security, cyber safety, and personal protection. Register now at your nearest police station to attend this valuable educational session.</p>
+                <a href="contact.html" class="announcement-link">Register Now →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics & Infographics -->
+    <section class="detailed-stats">
+        <h2>By The Numbers</h2>
+        <div class="stats-row">
+            <div class="stat-detail">
+                <div class="stat-icon">👮</div>
+                <h3>Personnel Strength</h3>
+                <div class="stat-value">50,000+</div>
+                <p>Dedicated officers and staff across the nation</p>
+            </div>
+            <div class="stat-detail">
+                <div class="stat-icon">🏢</div>
+                <h3>Police Stations</h3>
+                <div class="stat-value">500+</div>
+                <p>Strategic locations serving all districts</p>
+            </div>
+            <div class="stat-detail">
+                <div class="stat-icon">🚔</div>
+                <h3>Vehicles</h3>
+                <div class="stat-value">15,000+</div>
+                <p>Modern fleet for rapid deployment</p>
+            </div>
+            <div class="stat-detail">
+                <div class="stat-icon">📞</div>
+                <h3>Emergency Calls</h3>
+                <div class="stat-value">2M+</div>
+                <p>Handled annually with average 3-minute response</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="services-overview">
+        <h2>Comprehensive Services</h2>
+        <div class="services-detail-grid">
+            <div class="service-detail-card">
+                <h3>Crime Prevention</h3>
+                <ul>
+                    <li>✓ Patrol teams in every district</li>
+                    <li>✓ CCTV surveillance networks</li>
+                    <li>✓ Community policing initiatives</li>
+                    <li>✓ Crime hotlines and tips</li>
+                </ul>
+            </div>
+            <div class="service-detail-card">
+                <h3>Public Services</h3>
+                <ul>
+                    <li>✓ Character certificates</li>
+                    <li>✓ Vehicle registration</li>
+                    <li>✓ Firearm licenses</li>
+                    <li>✓ Route permits</li>
+                </ul>
+            </div>
+            <div class="service-detail-card">
+                <h3>Special Operations</h3>
+                <ul>
+                    <li>✓ Counter-terrorism unit</li>
+                    <li>✓ Cybercrime division</li>
+                    <li>✓ Special investigations</li>
+                    <li>✓ Crisis management</li>
+                </ul>
+            </div>
+            <div class="service-detail-card">
+                <h3>Community Programs</h3>
+                <ul>
+                    <li>✓ Safety workshops</li>
+                    <li>✓ Youth engagement</li>
+                    <li>✓ Child protection</li>
+                    <li>✓ Women empowerment</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>Need Immediate Assistance?</h2>
+            <p>Contact your nearest police station or call our emergency hotline for immediate help.</p>
+            <div class="cta-buttons">
+                <button class="cta-btn primary" onclick="document.getElementById('emergency').scrollIntoView()">Emergency Numbers</button>
+                <button class="cta-btn secondary" onclick="window.location.href='stations.html'">Find Station</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Contact -->
+    <section id="emergency" class="emergency">
+        <h2>Emergency Numbers</h2>
+        <div class="emergency-grid">
+            <div class="emergency-card">
+                <h3>General Emergency</h3>
+                <p class="emergency-number">15 or 911</p>
+                <p class="emergency-desc">Available 24/7 for all emergencies</p>
+            </div>
+            <div class="emergency-card">
+                <h3>Non-Emergency</h3>
+                <p class="emergency-number">021-XXXXX</p>
+                <p class="emergency-desc">For non-urgent inquiries</p>
+            </div>
+            <div class="emergency-card">
+                <h3>Complaint Cell</h3>
+                <p class="emergency-number">051-XXXXX</p>
+                <p class="emergency-desc">File complaints and grievances</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Quick Section -->
+    <section class="faq-quick">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-quick-grid">
+            <div class="faq-quick-item">
+                <h4>How do I file an FIR?</h4>
+                <p>You can file an FIR online through our portal or visit your nearest police station with relevant documents and complaint details.</p>
+            </div>
+            <div class="faq-quick-item">
+                <h4>What is the average response time?</h4>
+                <p>Our emergency response teams aim to reach you within 3-5 minutes in urban areas and 10-15 minutes in rural areas after receiving your call.</p>
+            </div>
+            <div class="faq-quick-item">
+                <h4>How can I check my case status?</h4>
+                <p>Visit our website, use the case status tracker with your FIR number, or contact your local station directly for updates.</p>
+            </div>
+            <div class="faq-quick-item">
+                <h4>Are online services secure?</h4>
+                <p>Yes, all online services use SSL encryption and latest security protocols to protect your personal information.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Pakistan Police is committed to maintaining law and order across the nation.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="stations.html">Find Station</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Pakistan Police. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

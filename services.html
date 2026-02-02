@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Pakistan Police</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Toast Container -->
+    <div id="toastContainer" class="toast-container"></div>
+    
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay"></div>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <svg class="logo-svg" width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Shield -->
+                    <path d="M17.5 2L4 8V16C4 26 17.5 32 17.5 32C17.5 32 31 26 31 16V8L17.5 2Z" fill="#ff5722"/>
+                    <!-- Inner Shield -->
+                    <path d="M17.5 5L7 10V16C7 24 17.5 29 17.5 29C17.5 29 28 24 28 16V10L17.5 5Z" fill="#ffffff"/>
+                    <!-- Badge Circle -->
+                    <circle cx="17.5" cy="17.5" r="7" fill="#0052a3"/>
+                    <!-- Badge Star -->
+                    <path d="M17.5 13L19.5 20H26.5L21 24.5L23 31.5L17.5 27L12 31.5L14 24.5L8.5 20H15.5L17.5 13Z" fill="#ff5722"/>
+                </svg>
+                <span>Pakistan Police</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="stations.html">Stations</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Title -->
+    <section class="page-header">
+        <h1>Our Services</h1>
+        <p>Comprehensive police services for all citizens</p>
+    </section>
+
+    <!-- Services Overview Section -->
+    <section class="services-overview">
+        <h2>Our Service Categories</h2>
+        <div class="overview-cards">
+            <div class="overview-card">
+                <div class="overview-icon">📋</div>
+                <h3>Crime Reporting</h3>
+                <p>File FIRs and report crimes</p>
+            </div>
+            <div class="overview-card">
+                <div class="overview-icon">🔍</div>
+                <h3>Investigation</h3>
+                <p>Professional case investigation</p>
+            </div>
+            <div class="overview-card">
+                <div class="overview-icon">🆘</div>
+                <h3>Emergency Response</h3>
+                <p>24/7 emergency assistance</p>
+            </div>
+            <div class="overview-card">
+                <div class="overview-icon">📞</div>
+                <h3>Lost & Found</h3>
+                <p>Reunite with lost items</p>
+            </div>
+            <div class="overview-card">
+                <div class="overview-icon">🚗</div>
+                <h3>Traffic Management</h3>
+                <p>Vehicle registration & safety</p>
+            </div>
+            <div class="overview-card">
+                <div class="overview-icon">👮</div>
+                <h3>Community Programs</h3>
+                <p>Community engagement</p>
+            </div>
+            <div class="overview-card">
+                <div class="overview-icon">🛡️</div>
+                <h3>Cyber Crime</h3>
+                <p>Digital crime protection</p>
+            </div>
+            <div class="overview-card">
+                <div class="overview-icon">📝</div>
+                <h3>Character Cert</h3>
+                <p>Character verification</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Detail -->
+    <section class="services-detail">
+        <h2>Detailed Service Information</h2>
+
+        <!-- Service 1: FIR Registration -->
+        <div class="service-detail-card">
+            <div class="service-detail-icon">📋</div>
+            <h3>FIR Registration</h3>
+            <p class="service-description">File a First Information Report (FIR) for any criminal offense. You can register FIRs online or visit your nearest police station. Our officers will guide you through the process professionally and courteously.</p>
+            
+            <div class="service-sections">
+                <div class="service-subsection">
+                    <h4>⏱️ Time Required</h4>
+                    <p>Online: 15-30 minutes | In-person: 30-45 minutes</p>
+                </div>
+                <div class="service-subsection">
+                    <h4>💰 Cost</h4>
+                    <p>Free - No charges for FIR registration</p>
+                </div>
+                <div class="service-subsection">
+                    <h4>📋 Required Documents</h4>
+                    <ul>
+                        <li>CNIC or valid ID</li>
+                        <li>Contact details</li>
+                        <li>Detailed description of incident</li>
+                        <li>Any supporting documents</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="service-process">
+                <h4>How to File an FIR</h4>
+                <ol class="process-steps">
+                    <li><strong>Visit Station or Online:</strong> Go to nearest police station or visit our online portal</li>
+                    <li><strong>Provide Details:</strong> Describe the incident in detail</li>
+                    <li><strong>Verification:</strong> Officers verify your information</li>
+                    <li><strong>Registration:</strong> FIR is officially registered</li>
+                    <li><strong>Get Copy:</strong> Receive copy of FIR for your records</li>
+                </ol>
+            </div>
+
+            <div class="service-faq">
+                <h4>❓ Frequently Asked Questions</h4>
+                <div class="faq-item">
+                    <p><strong>Q: Can I file FIR anonymously?</strong></p>
+                    <p>A: No, you must provide your identity for FIR registration.</p>
+                </div>
+                <div class="faq-item">
+                    <p><strong>Q: How long does investigation take?</strong></p>
+                    <p>A: Depends on case complexity, typically 30-90 days for basic investigation.</p>
+                </div>
+            </div>
+
+            <a href="contact.html" class="btn btn-primary">File FIR Now</a>
+        </div>
+
+        <!-- Service 2: Case Investigation -->
+        <div class="service-detail-card">
+            <div class="service-detail-icon">🔍</div>
+            <h3>Case Investigation</h3>
+            <p class="service-description">Our professional investigation team works around the clock to solve crimes and bring criminals to justice. Each case is handled with utmost care and dedication to ensure justice is served.</p>
+
+            <div class="service-sections">
+                <div class="service-subsection">
+                    <h4>⏱️ Duration</h4>
+                    <p>30-180 days depending on case complexity</p>
+                </div>
+                <div class="service-subsection">
+                    <h4>👥 Investigator Team</h4>
+                    <p>Dedicated team of trained investigators</p>
+                </div>
+                <div class="service-subsection">
+                    <h4>🎯 Eligibility</h4>
+                    <ul>
+                        <li>FIR must be registered</li>
+                        <li>Complaint registered within jurisdiction</li>
+                        <li>Legal crime offense</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="service-process">
+                <h4>Investigation Process</h4>
+                <ol class="process-steps">
+                    <li><strong>Case Assignment:</strong> Case assigned to investigation team</li>
+                    <li><strong>Evidence Collection:</strong> Gather evidence from crime scene</li>
+                    <li><strong>Witness Statements:</strong> Interview witnesses and complainant</li>
+                    <li><strong>Analysis:</strong> Analyze evidence and build case</li>
+                    <li><strong>Prosecution:</strong> Submit charge sheet to court</li>
+                </ol>
+            </div>
+
+            <a href="contact.html" class="btn btn-primary">Track Case</a>
+        </div>
+
+        <!-- Service 3: Emergency Response -->
+        <div class="service-detail-card">
+            <div class="service-detail-icon">🆘</div>
+            <h3>Emergency Response (15/911)</h3>
+            <p class="service-description">Our rapid emergency response team is available 24/7 for immediate assistance. In case of emergency, dial 15 or 911 and help will reach you within minutes.</p>
+
+            <div class="service-sections">
+                <div class="service-subsection">
+                    <h4>📞 Emergency Numbers</h4>
+                    <p><strong>Main:</strong> 15 | <strong>Alternative:</strong> 911</p>
+                </div>
+                <div class="service-subsection">
+                    <h4>⏱️ Response Time</h4>
+                    <p>Urban: 5-10 minutes | Rural: 15-20 minutes</p>
+                </div>
+                <div class="service-subsection">
+                    <h4>🚨 Emergency Types</h4>
+                    <ul>
+                        <li>Crime in progress</li>
+                        <li>Medical emergency with crime</li>
+                        <li>Accident/Traffic emergency</li>
+                        <li>Hostage situations</li>
+                        <li>Domestic violence</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="service-process">
+                <h4>What to Do in Emergency</h4>
+                <ol class="process-steps">
+                    <li><strong>Stay Calm:</strong> Take a deep breath and ensure your safety</li>
+                    <li><strong>Call 15/911:</strong> Dial emergency number immediately</li>
+                    <li><strong>Provide Details:</strong> Clearly state location and nature of emergency</li>
+                    <li><strong>Cooperate:</strong> Follow instructions from emergency operator</li>
+                    <li><strong>Stay Safe:</strong> Move to safe location if possible</li>
+                </ol>
+            </div>
+
+            <a href="#" class="btn btn-primary">Report Emergency</a>
+        </div>
+
+        <!-- Service 4: Lost & Found -->
+        <div class="service-detail-card">
+            <div class="service-detail-icon">📞</div>
+            <h3>Lost & Found Service</h3>
+            <p class="service-description">Lost valuable items? Our lost and found service helps reunite items with their owners. Report lost items or search for found belongings in our database.</p>
+
+            <div class="service-sections">
+                <div class="service-subsection">
+                    <h4>⏱️ Time to Report</h4>
+                    <p>Report within 48-72 hours for best results</p>
+                </div>
+                <div class="service-subsection">
+                    <h4>💰 Service Cost</h4>
+                    <p>Free reporting | Small handling fee if item recovered</p>
+                </div>
+                <div class="service-subsection">
+                    <h4>📋 Items Covered</h4>
+                    <ul>
+                        <li>Documents & IDs</li>
+                        <li>Jewelry & valuables</li>
+                        <li>Mobile phones</li>
+                        <li>Bags & wallets</li>
+                        <li>Electronics</li>
+                    </ul>
+                </div>
+            </div>
+
+            <a href="contact.html" class="btn btn-primary">Report Lost Item</a>
+        </div>
+
+        <!-- Service 5: Traffic Services -->
+        <div class="service-detail-card">
+            <div class="service-detail-icon">🚗</div>
+            <h3>Traffic Control & Vehicle Registration</h3>
+            <p class="service-description">Professional traffic management to ensure road safety. We also handle vehicle registration, licensing, and traffic violation cases. Follow traffic rules and drive safely.</p>
+
+            <div class="service-sections">
+                <div class="service-subsection">
+                    <h4>🚗 Vehicle Services</h4>
+                    <ul>
+                        <li>New vehicle registration</li>
+                        <li>License plate issuance</li>
+                        <li>Vehicle transfer documents</li>
+                        <li>Route permit</li>
+                    </ul>
+                </div>
+                <div class="service-subsection">
+                    <h4>⏱️ Processing Time</h4>
+                    <p>Vehicle Registration: 5-7 working days</p>
+                </div>
+                <div class="service-subsection">
+                    <h4>💰 Fees</h4>
+                    <p>Varies by vehicle type - Check with traffic office</p>
+                </div>
+            </div>
+
+            <a href="contact.html" class="btn btn-primary">Register Vehicle</a>
+        </div>
+
+        <!-- Service 6: Community Policing -->
+        <div class="service-detail-card">
+            <div class="service-detail-icon">👮</div>
+            <h3>Community Policing Programs</h3>
+            <p class="service-description">We believe in building strong relationships with our community. Our community policing initiatives focus on crime prevention, public awareness, and mutual cooperation.</p>
+
+            <div class="service-sections">
+                <div class="service-subsection">
+                    <h4>🎯 Program Focus</h4>
+                    <ul>
+                        <li>Crime prevention</li>
+                        <li>Youth engagement</li>
+                        <li>Women safety</li>
+                        <li>Public awareness</li>
+                    </ul>
+                </div>
+                <div class="service-subsection">
+                    <h4>👥 Target Audience</h4>
+                    <p>All age groups and communities</p>
+                </div>
+            </div>
+
+            <a href="contact.html" class="btn btn-primary">Join Program</a>
+        </div>
+
+        <!-- Service 7: Cyber Crime -->
+        <div class="service-detail-card">
+            <div class="service-detail-icon">🛡️</div>
+            <h3>Cyber Crime Protection & Investigation</h3>
+            <p class="service-description">Report cybercrime, online harassment, fraud, and scams. Our cyber crime cell specializes in investigating digital crimes and protecting citizens online.</p>
+
+            <div class="service-sections">
+                <div class="service-subsection">
+                    <h4>🔓 Covered Crimes</h4>
+                    <ul>
+                        <li>Online fraud & scams</li>
+                        <li>Identity theft</li>
+                        <li>Online harassment</li>
+                        <li>Hacking & data breach</li>
+                        <li>Malware attacks</li>
+                    </ul>
+                </div>
+                <div class="service-subsection">
+                    <h4>⏱️ Response Time</h4>
+                    <p>24-48 hours initial assessment</p>
+                </div>
+            </div>
+
+            <div class="service-process">
+                <h4>Cyber Crime Prevention Tips</h4>
+                <ul class="prevention-tips">
+                    <li>✓ Use strong, unique passwords</li>
+                    <li>✓ Enable two-factor authentication</li>
+                    <li>✓ Don't click suspicious links</li>
+                    <li>✓ Verify before financial transactions</li>
+                    <li>✓ Keep software updated</li>
+                </ul>
+            </div>
+
+            <a href="contact.html" class="btn btn-primary">Report Cyber Crime</a>
+        </div>
+
+        <!-- Service 8: Character Verification -->
+        <div class="service-detail-card">
+            <div class="service-detail-icon">📝</div>
+            <h3>Character Verification Certificate</h3>
+            <p class="service-description">Get character verification certificates for employment, visa, or educational purposes. Visit your police station with required documents and get verified quickly.</p>
+
+            <div class="service-sections">
+                <div class="service-subsection">
+                    <h4>📋 Required Documents</h4>
+                    <ul>
+                        <li>CNIC original & copy</li>
+                        <li>Application form</li>
+                        <li>2 passport photographs</li>
+                        <li>Purpose letter</li>
+                        <li>Police verification fee</li>
+                    </ul>
+                </div>
+                <div class="service-subsection">
+                    <h4>⏱️ Processing Time</h4>
+                    <p>5-10 working days</p>
+                </div>
+                <div class="service-subsection">
+                    <h4>💰 Fee</h4>
+                    <p>Rs. 500-1000 depending on purpose</p>
+                </div>
+            </div>
+
+            <div class="service-process">
+                <h4>Character Certificate Process</h4>
+                <ol class="process-steps">
+                    <li><strong>Apply:</strong> Submit application at police station</li>
+                    <li><strong>Verification:</strong> Police verify your background</li>
+                    <li><strong>Inquiry:</strong> May conduct inquiry in your locality</li>
+                    <li><strong>Issue:</strong> Certificate issued if verified</li>
+                    <li><strong>Collect:</strong> Collect from police station</li>
+                </ol>
+            </div>
+
+            <a href="contact.html" class="btn btn-primary">Apply Now</a>
+        </div>
+    </section>
+
+    <!-- Service Testimonials -->
+    <section class="service-testimonials">
+        <h2>What Citizens Say</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial">
+                <p>"Excellent service! Filed FIR online and got response within 24 hours. Highly professional team."</p>
+                <p class="testimonial-author">- Ahmad Khan</p>
+            </div>
+            <div class="testimonial">
+                <p>"Emergency response was incredibly fast. Officers were well-trained and handled situation perfectly."</p>
+                <p class="testimonial-author">- Fatima Hassan</p>
+            </div>
+            <div class="testimonial">
+                <p>"Character verification process was smooth and quick. Got certificate within 7 days."</p>
+                <p class="testimonial-author">- Muhammad Ali</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Support -->
+    <section class="quick-support">
+        <h2>Need Help?</h2>
+        <div class="support-options">
+            <div class="support-card">
+                <h3>📞 Call Us</h3>
+                <p>Dial 15 for emergency</p>
+                <p>0300-POLICE for queries</p>
+            </div>
+            <div class="support-card">
+                <h3>💬 Chat Support</h3>
+                <p>Live chat available 9 AM - 9 PM</p>
+                <a href="live-chat.html" class="btn btn-secondary">Start Chat</a>
+            </div>
+            <div class="support-card">
+                <h3>📧 Email Us</h3>
+                <p>support@pakistanpolice.gov.pk</p>
+                <p>Response within 48 hours</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Pakistan Police is committed to maintaining law and order across the nation.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="stations.html">Find Station</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Pakistan Police. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News & Updates - Pakistan Police</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Toast Container -->
+    <div id="toastContainer" class="toast-container"></div>
+    
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay"></div>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <svg class="logo-svg" width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Shield -->
+                    <path d="M17.5 2L4 8V16C4 26 17.5 32 17.5 32C17.5 32 31 26 31 16V8L17.5 2Z" fill="#ff5722"/>
+                    <!-- Inner Shield -->
+                    <path d="M17.5 5L7 10V16C7 24 17.5 29 17.5 29C17.5 29 28 24 28 16V10L17.5 5Z" fill="#ffffff"/>
+                    <!-- Badge Circle -->
+                    <circle cx="17.5" cy="17.5" r="7" fill="#0052a3"/>
+                    <!-- Badge Star -->
+                    <path d="M17.5 13L19.5 20H26.5L21 24.5L23 31.5L17.5 27L12 31.5L14 24.5L8.5 20H15.5L17.5 13Z" fill="#ff5722"/>
+                </svg>
+                <span>Pakistan Police</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="stations.html">Stations</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="news.html" class="active">News</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>News & Updates</h1>
+        <p>Latest updates from Pakistan Police</p>
+    </section>
+
+    <!-- Breaking News Alert -->
+    <section class="breaking-news">
+        <div class="breaking-banner">
+            <span class="breaking-badge">🔴 BREAKING NEWS</span>
+            <h3>Major Cybercrime Ring Busted - 47 Arrests Made</h3>
+            <p>Pakistan Police successfully dismantles organized cybercrime network. Investigation ongoing.</p>
+            <a href="#" class="read-more">Read Full Story →</a>
+        </div>
+    </section>
+
+    <!-- Featured Article -->
+    <section class="featured-article">
+        <div class="featured-content">
+            <div class="featured-image">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='300'%3E%3Crect fill='%230052a3' width='600' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='48' fill='white' text-anchor='middle' dominant-baseline='middle'%3EFeatured Story%3C/text%3E%3C/svg%3E" alt="Featured">
+            </div>
+            <div class="featured-text">
+                <span class="featured-tag">FEATURED</span>
+                <h2>Operation Clean-Up: 5,000 Criminals Arrested in Major Drive</h2>
+                <p class="featured-excerpt">Pakistan Police launched nationwide operation against criminal elements, resulting in record-breaking arrests and recovery of weapons and drugs. The operation was coordinated across all provinces.</p>
+                <div class="featured-meta">
+                    <span>📅 Published: January 15, 2024</span>
+                    <span>👤 By: PR Department</span>
+                </div>
+                <a href="operation-cleanup-article.html" class="btn btn-primary">Read Full Article</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Filter -->
+    <section class="news-filter">
+        <div class="filter-container">
+            <button class="filter-btn active" onclick="filterNews('all')">All News</button>
+            <button class="filter-btn" onclick="filterNews('alert')">⚠️ Alerts</button>
+            <button class="filter-btn" onclick="filterNews('achievement')">🏆 Achievements</button>
+            <button class="filter-btn" onclick="filterNews('announcement')">📢 Announcements</button>
+        </div>
+        <div class="sort-controls">
+            <label>Sort by:</label>
+            <select onchange="sortNews(this.value)">
+                <option value="latest">Latest First</option>
+                <option value="oldest">Oldest First</option>
+            </select>
+        </div>
+    </section>
+
+    <!-- News Articles Grid -->
+    <section class="news-section">
+        <h2>Latest News Updates</h2>
+        <div class="news-container" id="newsContainer">
+            <!-- News items will be loaded here -->
+        </div>
+    </section>
+
+    <!-- News Archive -->
+    <section class="news-archive">
+        <h2>News Archive</h2>
+        <div class="archive-grid">
+            <div class="archive-section">
+                <h3>📅 Browse by Month</h3>
+                <ul class="archive-list">
+                    <li><a href="#" onclick="archiveByMonth('January 2024')">January 2024 (15 articles)</a></li>
+                    <li><a href="#" onclick="archiveByMonth('December 2023')">December 2023 (12 articles)</a></li>
+                    <li><a href="#" onclick="archiveByMonth('November 2023')">November 2023 (18 articles)</a></li>
+                    <li><a href="#" onclick="archiveByMonth('October 2023')">October 2023 (14 articles)</a></li>
+                    <li><a href="#" onclick="archiveByMonth('September 2023')">September 2023 (10 articles)</a></li>
+                </ul>
+            </div>
+            <div class="archive-section">
+                <h3>🏷️ Browse by Category</h3>
+                <ul class="archive-list">
+                    <li><a href="#" onclick="filterNews('alert')">Alerts (45 articles)</a></li>
+                    <li><a href="#" onclick="filterNews('achievement')">Achievements (38 articles)</a></li>
+                    <li><a href="#" onclick="filterNews('announcement')">Announcements (52 articles)</a></li>
+                    <li><a href="#" onclick="filterNews('training')">Training Programs (25 articles)</a></li>
+                    <li><a href="#" onclick="filterNews('community')">Community Programs (31 articles)</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Subscribe -->
+    <section class="newsletter-section">
+        <div class="newsletter-content">
+            <h2>📧 Subscribe to Our Newsletter</h2>
+            <p>Get latest news and updates delivered to your inbox</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required class="form-control">
+                <select class="form-control" required>
+                    <option value="">Select frequency</option>
+                    <option value="daily">Daily Updates</option>
+                    <option value="weekly">Weekly Digest</option>
+                    <option value="monthly">Monthly Summary</option>
+                </select>
+                <button type="submit" class="btn btn-primary">Subscribe Now</button>
+            </form>
+            <p class="newsletter-privacy">We respect your privacy. Unsubscribe at any time.</p>
+        </div>
+    </section>
+
+    <!-- Related News Section -->
+    <section class="related-news">
+        <h2>Related Stories</h2>
+        <div class="related-grid">
+            <div class="related-card">
+                <div class="related-image">
+                    <span>📰</span>
+                </div>
+                <h4>Police Academy Graduates 500 Officers</h4>
+                <p class="related-date">January 10, 2024</p>
+                <p>New batch trained in modern policing techniques...</p>
+                <a href="#">Read More →</a>
+            </div>
+            <div class="related-card">
+                <div class="related-image">
+                    <span>🚔</span>
+                </div>
+                <h4>New Fleet of Police Vehicles Deployed</h4>
+                <p class="related-date">January 8, 2024</p>
+                <p>500 modern patrol vehicles deployed across regions...</p>
+                <a href="#">Read More →</a>
+            </div>
+            <div class="related-card">
+                <div class="related-image">
+                    <span>🛡️</span>
+                </div>
+                <h4>Community Safety Awareness Campaign</h4>
+                <p class="related-date">January 5, 2024</p>
+                <p>New public awareness campaign launched nationwide...</p>
+                <a href="#">Read More →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Load More -->
+    <section class="load-more-section">
+        <button class="btn btn-secondary btn-large" onclick="loadMoreNews()">Load More News</button>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Pakistan Police is committed to maintaining law and order across the nation.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="stations.html">Find Station</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Pakistan Police. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

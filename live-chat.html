@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Chat - Pakistan Police</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Toast Container -->
+    <div id="toastContainer" class="toast-container"></div>
+    
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <svg class="logo-svg" width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M17.5 2L4 8V16C4 26 17.5 32 17.5 32C17.5 32 31 26 31 16V8L17.5 2Z" fill="#ff5722"/>
+                    <path d="M17.5 5L7 10V16C7 24 17.5 29 17.5 29C17.5 29 28 24 28 16V10L17.5 5Z" fill="#ffffff"/>
+                    <circle cx="17.5" cy="17.5" r="7" fill="#0052a3"/>
+                    <path d="M17.5 13L19.5 20H26.5L21 24.5L23 31.5L17.5 27L12 31.5L14 24.5L8.5 20H15.5L17.5 13Z" fill="#ff5722"/>
+                </svg>
+                <span>Pakistan Police</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="stations.html">Stations</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Live Chat Support</h1>
+        <p>Chat with our support team 24/7</p>
+    </section>
+
+    <!-- Chat Section -->
+    <section class="chat-section">
+        <div class="chat-container">
+            <div class="chat-header">
+                <h2>💬 Police Support Chat</h2>
+                <p>Online now - Average response time: 2 minutes</p>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <p><strong>Police Support:</strong> Hello! Welcome to Pakistan Police Live Chat. How can we help you today?</p>
+                    <span class="message-time">Now</span>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <input type="text" id="chatInput" class="chat-input" placeholder="Type your message here..." onkeypress="handleChatKeypress(event)">
+                <button class="btn btn-primary" onclick="sendChatMessage()">Send</button>
+            </div>
+        </div>
+
+        <div class="chat-info">
+            <h3>Chat Support Hours</h3>
+            <div class="chat-hours">
+                <p><strong>Monday - Friday:</strong> 9:00 AM - 9:00 PM</p>
+                <p><strong>Saturday:</strong> 10:00 AM - 6:00 PM</p>
+                <p><strong>Sunday:</strong> 10:00 AM - 4:00 PM</p>
+                <p class="emergency-note"><strong>Emergency (24/7):</strong> Call 15 or 911</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Related to Chat -->
+    <section class="chat-faq">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-grid">
+            <div class="faq-item-card">
+                <h3>How long does it take to get a response?</h3>
+                <p>Average response time is 2-5 minutes during business hours. Response may be slower during peak times.</p>
+            </div>
+            <div class="faq-item-card">
+                <h3>Can I chat with a live officer?</h3>
+                <p>Yes, our trained support officers are available to assist you with your queries and concerns.</p>
+            </div>
+            <div class="faq-item-card">
+                <h3>Is my chat conversation private?</h3>
+                <p>Yes, all conversations are private and secure. We follow strict privacy and data protection policies.</p>
+            </div>
+            <div class="faq-item-card">
+                <h3>Can I chat about emergency issues?</h3>
+                <p>For emergencies, please call 15 or 911 immediately. Chat is for non-emergency inquiries.</p>
+            </div>
+            <div class="faq-item-card">
+                <h3>What languages are supported?</h3>
+                <p>We support Urdu, English, and regional languages. Select your preferred language in chat.</p>
+            </div>
+            <div class="faq-item-card">
+                <h3>Can I save my chat history?</h3>
+                <p>Yes, you can download or email your chat transcript after the conversation ends.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Topics -->
+    <section class="support-topics">
+        <h2>Quick Support Topics</h2>
+        <div class="topics-grid">
+            <div class="topic-card" onclick="window.location.href='services.html#fir'">
+                <div class="topic-icon">📋</div>
+                <h3>FIR Registration</h3>
+                <p>Get help with filing a First Information Report</p>
+            </div>
+            <div class="topic-card" onclick="window.location.href='services.html#tracking'">
+                <div class="topic-icon">🔍</div>
+                <h3>Case Tracking</h3>
+                <p>Track the status of your case</p>
+            </div>
+            <div class="topic-card" onclick="window.location.href='services.html#emergency'">
+                <div class="topic-icon">🆘</div>
+                <h3>Emergency</h3>
+                <p>Report an emergency situation</p>
+            </div>
+            <div class="topic-card" onclick="window.location.href='services.html#lost'">
+                <div class="topic-icon">📞</div>
+                <h3>Lost & Found</h3>
+                <p>Report lost or found items</p>
+            </div>
+            <div class="topic-card" onclick="window.location.href='services.html#character'">
+                <div class="topic-icon">📝</div>
+                <h3>Character Certificate</h3>
+                <p>Get help with character verification</p>
+            </div>
+            <div class="topic-card" onclick="window.location.href='services.html#cyber'">
+                <div class="topic-icon">🛡️</div>
+                <h3>Cyber Crime</h3>
+                <p>Report cyber crime or online fraud</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Other Contact Options -->
+    <section class="other-contact-options">
+        <h2>Other Ways to Reach Us</h2>
+        <div class="contact-methods">
+            <div class="method-card">
+                <div class="method-icon">📞</div>
+                <h3>Call Us</h3>
+                <p><strong>Emergency:</strong> 15 or 911</p>
+                <p><strong>General:</strong> 051-9201234</p>
+                <p>Available 24/7</p>
+            </div>
+            <div class="method-card">
+                <div class="method-icon">📧</div>
+                <h3>Email Us</h3>
+                <p>support@pakistanpolice.gov.pk</p>
+                <p>Response within 48 hours</p>
+                <button class="btn btn-secondary" onclick="window.location.href='contact.html'">Send Email</button>
+            </div>
+            <div class="method-card">
+                <div class="method-icon">🏢</div>
+                <h3>Visit Us</h3>
+                <p>Find your nearest police station</p>
+                <p>Open 24 hours</p>
+                <button class="btn btn-secondary" onclick="window.location.href='stations.html'">Find Station</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Pakistan Police is committed to maintaining law and order across the nation.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Pakistan Police. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function sendChatMessage() {
+            const input = document.getElementById('chatInput');
+            const message = input.value.trim();
+            
+            if (message) {
+                const chatMessages = document.getElementById('chatMessages');
+                
+                // Add user message
+                const userDiv = document.createElement('div');
+                userDiv.className = 'message user-message';
+                userDiv.innerHTML = `<p><strong>You:</strong> ${message}</p><span class="message-time">Now</span>`;
+                chatMessages.appendChild(userDiv);
+                
+                input.value = '';
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+                
+                // Simulate bot response
+                setTimeout(() => {
+                    const botDiv = document.createElement('div');
+                    botDiv.className = 'message bot-message';
+                    botDiv.innerHTML = `<p><strong>Police Support:</strong> Thank you for your inquiry. A support officer will assist you shortly.</p><span class="message-time">Now</span>`;
+                    chatMessages.appendChild(botDiv);
+                    chatMessages.scrollTop = chatMessages.scrollHeight;
+                }, 1000);
+            }
+        }
+
+        function handleChatKeypress(event) {
+            if (event.key === 'Enter') {
+                sendChatMessage();
+            }
+        }
+    </script>
+</body>
+</html>

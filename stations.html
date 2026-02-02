@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Police Stations - Pakistan Police</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Toast Container -->
+    <div id="toastContainer" class="toast-container"></div>
+    
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay"></div>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <svg class="logo-svg" width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Shield -->
+                    <path d="M17.5 2L4 8V16C4 26 17.5 32 17.5 32C17.5 32 31 26 31 16V8L17.5 2Z" fill="#ff5722"/>
+                    <!-- Inner Shield -->
+                    <path d="M17.5 5L7 10V16C7 24 17.5 29 17.5 29C17.5 29 28 24 28 16V10L17.5 5Z" fill="#ffffff"/>
+                    <!-- Badge Circle -->
+                    <circle cx="17.5" cy="17.5" r="7" fill="#0052a3"/>
+                    <!-- Badge Star -->
+                    <path d="M17.5 13L19.5 20H26.5L21 24.5L23 31.5L17.5 27L12 31.5L14 24.5L8.5 20H15.5L17.5 13Z" fill="#ff5722"/>
+                </svg>
+                <span>Pakistan Police</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="stations.html" class="active">Stations</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Title -->
+    <section class="page-header">
+        <h1>Police Stations Locator</h1>
+        <p>Find your nearest police station</p>
+    </section>
+
+    <!-- Featured Stations -->
+    <section class="featured-stations">
+        <h2>Featured Police Stations</h2>
+        <div class="featured-grid">
+            <div class="featured-card">
+                <div class="card-header">
+                    <h3>Islamabad Metropolitan Police</h3>
+                    <span class="badge">Capital</span>
+                </div>
+                <div class="card-content">
+                    <p><strong>Address:</strong> Police Head Office, Rawalpindi</p>
+                    <p><strong>Phone:</strong> 051-9201234</p>
+                    <p><strong>Hours:</strong> 24/7 Open</p>
+                    <p><strong>Services:</strong> All services available</p>
+                        <a href="contact.html" class="btn btn-secondary btn-small">View Details</a>
+                </div>
+            </div>
+            <div class="featured-card">
+                <div class="card-header">
+                    <h3>Lahore Police</h3>
+                    <span class="badge">Punjab</span>
+                </div>
+                <div class="card-content">
+                    <p><strong>Address:</strong> Police Avenue, Lahore</p>
+                    <p><strong>Phone:</strong> 042-9201234</p>
+                    <p><strong>Hours:</strong> 24/7 Open</p>
+                    <p><strong>Services:</strong> All services available</p>
+                        <a href="contact.html" class="btn btn-secondary btn-small">View Details</a>
+                </div>
+            </div>
+            <div class="featured-card">
+                <div class="card-header">
+                    <h3>Karachi Police</h3>
+                    <span class="badge">Sindh</span>
+                </div>
+                <div class="card-content">
+                    <p><strong>Address:</strong> Police Head Office, Karachi</p>
+                    <p><strong>Phone:</strong> 021-9201234</p>
+                    <p><strong>Hours:</strong> 24/7 Open</p>
+                    <p><strong>Services:</strong> All services available</p>
+                        <a href="contact.html" class="btn btn-secondary btn-small">View Details</a>
+                </div>
+            </div>
+            <div class="featured-card">
+                <div class="card-header">
+                    <h3>Peshawar Police</h3>
+                    <span class="badge">KPK</span>
+                </div>
+                <div class="card-content">
+                    <p><strong>Address:</strong> Police Head Office, Peshawar</p>
+                    <p><strong>Phone:</strong> 091-9201234</p>
+                    <p><strong>Hours:</strong> 24/7 Open</p>
+                    <p><strong>Services:</strong> All services available</p>
+                        <a href="contact.html" class="btn btn-secondary btn-small">View Details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Station Categories by Province -->
+    <section class="station-categories">
+        <h2>Browse Stations by Province</h2>
+        <div class="category-tabs">
+            <button class="cat-tab active" onclick="filterByProvince('All')">All Provinces</button>
+            <button class="cat-tab" onclick="filterByProvince('Punjab')">Punjab</button>
+            <button class="cat-tab" onclick="filterByProvince('Sindh')">Sindh</button>
+            <button class="cat-tab" onclick="filterByProvince('KPK')">KPK</button>
+            <button class="cat-tab" onclick="filterByProvince('Balochistan')">Balochistan</button>
+            <button class="cat-tab" onclick="filterByProvince('Islamabad')">Islamabad</button>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <h2>Find Your Nearest Police Station</h2>
+        <div class="search-box">
+            <input type="text" id="stationSearch" class="form-control" placeholder="Search by location, city or station name...">
+            <button class="btn btn-primary" onclick="searchStations()">Search</button>
+        </div>
+        <div class="search-filters">
+            <label>Filter by service:</label>
+            <select class="form-control" id="serviceFilter" onchange="filterByService()">
+                <option value="">All Services</option>
+                <option value="FIR">FIR Registration</option>
+                <option value="Investigation">Investigation</option>
+                <option value="Lost Found">Lost & Found</option>
+                <option value="Traffic">Traffic</option>
+            </select>
+        </div>
+    </section>
+
+    <!-- Stations Grid -->
+    <section class="stations-section">
+        <h2>Police Stations Network</h2>
+        <div id="stationsContainer" class="stations-container">
+            <!-- Stations will be loaded here -->
+        </div>
+    </section>
+
+    <!-- Station Statistics -->
+    <section class="station-stats">
+        <h2>Network Statistics</h2>
+        <div class="stats-grid">
+            <div class="stat-box">
+                <h3>1500+</h3>
+                <p>Police Stations</p>
+            </div>
+            <div class="stat-box">
+                <h3>6</h3>
+                <p>Provinces & Regions</p>
+            </div>
+            <div class="stat-box">
+                <h3>24/7</h3>
+                <p>Service Coverage</p>
+            </div>
+            <div class="stat-box">
+                <h3>100K+</h3>
+                <p>Personnel</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Contact -->
+    <section class="quick-contact-section">
+        <h2>Emergency Numbers</h2>
+        <div class="emergency-numbers">
+            <div class="emergency-card">
+                <h3>🚨 General Emergency</h3>
+                <p class="emergency-number">15</p>
+                <p>Available 24/7 for all emergencies</p>
+            </div>
+            <div class="emergency-card">
+                <h3>👮 Police Complaint</h3>
+                <p class="emergency-number">0800-POLICE</p>
+                <p>File complaints against police officers</p>
+            </div>
+            <div class="emergency-card">
+                <h3>🚗 Traffic Emergency</h3>
+                <p class="emergency-number">115</p>
+                <p>Road accidents and traffic violations</p>
+            </div>
+            <div class="emergency-card">
+                <h3>👩‍👧 Women Safety</h3>
+                <p class="emergency-number">15</p>
+                <p>24/7 women protection services</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Station Location Tips -->
+    <section class="location-tips">
+        <h2>How to Find Your Nearest Station</h2>
+        <div class="tips-grid">
+            <div class="tip-card">
+                <span class="tip-number">1</span>
+                <h3>Use Search Function</h3>
+                <p>Enter your city name or location in the search box above to find nearby police stations instantly.</p>
+            </div>
+            <div class="tip-card">
+                <span class="tip-number">2</span>
+                <h3>Browse by Province</h3>
+                <p>Select your province using the category buttons to view all police stations in your area.</p>
+            </div>
+            <div class="tip-card">
+                <span class="tip-number">3</span>
+                <h3>Check Services</h3>
+                <p>Filter stations by the services you need, such as FIR registration or investigation support.</p>
+            </div>
+            <div class="tip-card">
+                <span class="tip-number">4</span>
+                <h3>Get Details</h3>
+                <p>Click on any station to view complete contact information, hours, and available services.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Pakistan Police is committed to maintaining law and order across the nation.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Pakistan Police. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
